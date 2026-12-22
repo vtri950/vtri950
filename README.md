@@ -1,6 +1,6 @@
 # Hi, I'm Vidit 👋
 
-📍 **Bangalore, India** | 🧰 **Full-stack & AI platform engineer** | ✈️ **3 years at Amadeus**
+📍 **India** | 🧰 **Full-stack & AI platform engineer** | ✈️ **Previously 3 years at Amadeus**
 
 I build the boring, load-bearing parts: Java and Python backends, the Kubernetes and Helm underneath them, and lately the agents that test, file issues and raise pull requests on their own.
 
@@ -58,9 +58,8 @@ I build the boring, load-bearing parts: Java and Python backends, the Kubernetes
 
 ## What I'm Doing Now
 
-- **Wrapping up 3 years at Amadeus** in October 2026 and looking for the next full-stack, platform or AI-agent engineering role
+- **Building small, useful web apps and developer tools** end to end, from data model to deployment
 - **Keeping the open-source tools above alive** - skills, risk-gate, planview and v_slash
-- **Exploring the agent loop as a pattern** outside any one company's pipeline
 - **Grinding problems** - on [LeetCode](https://leetcode.com/u/prime_255/) and NeetCode
 
 ## Connect
@@ -79,9 +78,7 @@ I build the boring, load-bearing parts: Java and Python backends, the Kubernetes
 <details>
 <summary>Random Facts</summary>
 
-- Mechanical engineer by degree (IIT Hyderabad), software engineer by choice
 - First real project was moving a 30-developer team from Docker Desktop to Podman
 - Was the sole maintainer of a network-connectivity-as-code repo for three years and still likes it
-- Runs AI agents in a loop so I can watch the PRs land
 
 </details>
